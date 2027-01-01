@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>柴柴小組 | Woof.exe 汪汪執行檔</title>
+    <link rel="icon" type="image/png" href="images/favicon-duo.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="top">
+        <div class="wrap">
+            <h1>Woof.exe 汪汪執行檔</h1>
+            <p>一個人，四隻柴柴的小組專頁</p>
+        </div>
+    </div>
+    <nav class="nav" aria-label="主選單">
+        <div class="wrap">
+            <a href="home.html">首頁</a>
+            <a href="team.html" class="active" aria-current="page">柴柴小組</a>
+            <a href="sophia_new.html">優化版</a>
+            <a href="sophia_old.html">課堂練習版</a>
+            <button class="btn small" id="themeBtn" type="button">夜晚模式</button>
+        </div>
+    </nav>
+    <div class="wrap row">
+        <aside class="side">
+            <div class="box">
+                <h3>PLAYER</h3>
+                <img class="pix" src="images/shiba-red-front.png" alt="赤柴正面像素圖">
+                <p><b>薰柴</b></p>
+                <h3>目前位置</h3>
+                <p>柴柴小組</p>
+                <h3>好感度</h3>
+                <div id="hearts" aria-hidden="true"></div><button class="btn" id="pat" type="button">摸摸頭 ▶</button>
+                <p id="patMsg">好感度 0/10</p><button class="btn small" id="patReset" type="button">重來</button>
+            </div>
+        </aside>
+        <main class="main">
+            <section class="sec">
+                <h2>組名由來</h2>
+                <p><b>Woof.exe</b> 是「汪汪執行檔」：柴犬會汪汪叫，.exe 是資工系最熟悉的執行檔。我一個人同時在跑好幾件事（寫程式、教學、畫畫、追劇），像多執行緒一樣，所以每個面向用一隻柴柴代表。</p>
+                <p>組員只有我一個人，四隻柴柴就是四種毛色的我。</p>
+            </section>
+            <div class="fx" data-fx="pull" data-text="柴柴拉著四張名片跑來了！"></div>
+            <section class="sec">
+                <h2>四隻柴柴</h2>
+                <div class="cards">
+                    <div class="shiba-card" tabindex="0" role="button" data-bark="汪！我是赤柴" aria-label="赤柴，按一下會叫">
+                        <div class="pic"><img class="pix" src="images/shiba-red-front.png" alt="赤柴像素插圖"></div>
+                        <h3>赤柴</h3>
+                        <p><b>開發者 薰柴</b></p>
+                        <p>夜貓子，愛 debug</p>
+                    </div>
+                    <div class="shiba-card" tabindex="0" role="button" data-bark="汪！我是黑柴" aria-label="黑柴，按一下會叫">
+                        <div class="pic"><img class="pix" src="images/shiba-black-front.png" alt="黑柴像素插圖"></div>
+                        <h3>黑柴</h3>
+                        <p><b>助教 薰柴</b></p>
+                        <p>溫柔，愛教人</p>
+                    </div>
+                    <div class="shiba-card" tabindex="0" role="button" data-bark="汪！我是白柴" aria-label="白柴，按一下會叫">
+                        <div class="pic"><img class="pix" src="images/shiba-cream-front.png" alt="白柴像素插圖"></div>
+                        <h3>白柴</h3>
+                        <p><b>畫畫 薰柴</b></p>
+                        <p>安靜專心，一畫就忘記時間</p>
+                    </div>
+                    <div class="shiba-card" tabindex="0" role="button" data-bark="汪！我是豆柴" aria-label="豆柴，按一下會叫">
+                        <div class="pic"><img class="pix mini" src="images/shiba-red-front.png" alt="豆柴像素插圖"></div>
+                        <h3>豆柴</h3>
+                        <p><b>追劇 薰柴</b></p>
+                        <p>愛玩，愛聊劇情</p>
+                    </div>
+                </div>
+                <p>點一下柴柴會叫。我的個人頁有兩版：<a href="sophia_new.html">優化版</a>與<a href="sophia_old.html">課堂練習版</a>。</p>
+            </section>
+            <section class="sec">
+                <h2>三色柴柴圖鑑</h2>
+                <img class="pix sheet" src="images/shiba-sheet.png" alt="赤柴、黑柴、白柴的正面、側面、背面像素圖鑑">
+            </section>
+            <section class="sec">
+                <h2>柴柴比較表</h2>
+                <div class="tablewrap">
+                    <table class="compare">
+                        <tr>
+                            <th>柴柴</th>
+                            <th>毛色</th>
+                            <th>面向</th>
+                            <th>個性</th>
+                            <th>代表作／收藏</th>
+                            <th>座右銘</th>
+                        </tr>
+                        <tr>
+                            <td>赤柴</td>
+                            <td>橘棕</td>
+                            <td>開發者 薰柴</td>
+                            <td>夜貓子，愛 debug</td>
+                            <td>課程推薦系統（個人專案）</td>
+                            <td>程式會騙人，log 不會</td>
+                        </tr>
+                        <tr>
+                            <td>黑柴</td>
+                            <td>深棕黑</td>
+                            <td>助教 薰柴</td>
+                            <td>溫柔，愛教人</td>
+                            <td>課程助教與教學教材</td>
+                            <td>講到對方聽懂才算會</td>
+                        </tr>
+                        <tr>
+                            <td>白柴</td>
+                            <td>奶油白</td>
+                            <td>畫畫 薰柴</td>
+                            <td>安靜專心，一畫就忘記時間</td>
+                            <td>畫作與畫具收藏（請見優化版或課堂練習版）</td>
+                            <td>唯有慢工出細活</td>
+                        </tr>
+                        <tr>
+                            <td>豆柴</td>
+                            <td>小隻橘</td>
+                            <td>追劇 薰柴</td>
+                            <td>愛玩，愛聊劇情</td>
+                            <td>最愛的劇單（請見優化版或課堂練習版）</td>
+                            <td>不放過任何一個場景</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <section class="sec">
+                <h2>切換執行緒</h2>
+                <p>薰柴 同時跑四個執行緒，選一隻柴柴看牠在做什麼。</p>
+                <div class="tabs" role="tablist">
+                    <button class="tab" type="button" data-tab="p0" aria-selected="true">赤柴</button>
+                    <button class="tab" type="button" data-tab="p1" aria-selected="false">黑柴</button>
+                    <button class="tab" type="button" data-tab="p2" aria-selected="false">白柴</button>
+                    <button class="tab" type="button" data-tab="p3" aria-selected="false">豆柴</button>
+                </div>
+                <div class="panel" id="p0">
+                    <h3>開發者 薰柴</h3>
+                    <p><b>啟動條件</b>：出現紅字錯誤<br><b>執行中</b>：翻 log、下中斷點<br><b>結束條件</b>：bug 修好（或天亮）</p>
+                </div>
+                <div class="panel" id="p1" hidden>
+                    <h3>助教 薰柴</h3>
+                    <p><b>啟動條件</b>：有人說「我看不懂」<br><b>執行中</b>：換個比喻再講一次<br><b>結束條件</b>：對方點頭</p>
+                </div>
+                <div class="panel" id="p2" hidden>
+                    <h3>畫畫 薰柴</h3>
+                    <p><b>啟動條件</b>：靈感來了<br><b>執行中</b>：打草稿、上色<br><b>結束條件</b>：發現時間過很久</p>
+                </div>
+                <div class="panel" id="p3" hidden>
+                    <h3>追劇 薰柴</h3>
+                    <p><b>啟動條件</b>：作業交完<br><b>執行中</b>：一集接一集<br><b>結束條件</b>：「再一集就睡」失效</p>
+                </div>
+            </section>
+            <section class="sec">
+                <h2>共同點與不同點</h2>
+                <div class="two">
+                    <div>
+                        <h3>認真模式</h3>
+                        <p>寫程式、備課。安靜、專注，會一直盯著問題。</p>
+                    </div>
+                    <div>
+                        <h3>放鬆模式</h3>
+                        <p>畫畫、追劇，慢慢充電。</p>
+                    </div>
+                </div>
+            </section>
+            <div class="fx" data-fx="butt" data-text="搖屁股慶祝，時間軸出場！"></div>
+            <section class="sec">
+                <h2>小組里程碑</h2>
+                <ol class="timeline">
+                    <li><b>入學</b>：進入銘傳大學資訊工程學系。</li>
+                    <li><b>做專案</b>：開發課程推薦系統。</li>
+                    <li><b>擔任助教</b>：開始整理教學教材。</li>
+                </ol>
+                <blockquote class="motto">「沒有做不到的事，只有你想不到的事」</blockquote>
+            </section>
+            <div class="fx" data-fx="bow" data-text="翹屁股！設計原理要登場了"></div>
+            <section class="sec" id="design">
+                <h2>色彩規劃與設計原理</h2>
+                <h3>配色方式</h3>
+                <p>色票見<a href="home.html">首頁</a>。採<b>類比色</b>（橘、棕、粉都在暖色系）加一個<b>強調色</b>，背景用奶油白，呼應柴犬毛色的溫暖感。文字深咖啡 #3E2A1B 在奶油白 #FFF8EC 上對比很高；柴柴橘上的字也用深咖啡，確保看得清楚。</p>
+                <h3>介面設計八大黃金定律</h3>
+                <div class="tablewrap">
+                    <table>
+                        <tr>
+                            <th>定律</th>
+                            <th>本網站的做法</th>
+                        </tr>
+                        <tr>
+                            <td>1. 為一致性努力</td>
+                            <td>所有內頁共用 style.css、選單位置、色票與像素方框風格。</td>
+                        </tr>
+                        <tr>
+                            <td>2. 滿足普遍可用性</td>
+                            <td>響應式版面、高對比文字、圖片有 alt、可用鍵盤操作柴柴卡片。</td>
+                        </tr>
+                        <tr>
+                            <td>3. 提供有用的回饋</td>
+                            <td>選單 hover 變色、目前頁高亮、點柴柴會冒出對話泡泡，好感度滿格時柴柴會轉圈跳躍。</td>
+                        </tr>
+                        <tr>
+                            <td>4. 設計結束的對話</td>
+                            <td>好感度摸滿 10 下會顯示 MAX 完成訊息，內頁頁尾有結束語。</td>
+                        </tr>
+                        <tr>
+                            <td>6. 允許簡單取消</td>
+                            <td>計數器可「重來」、收藏可再按一次收合、深淺色依時間自動切換，也能手動覆蓋。</td>
+                        </tr>
+                        <tr>
+                            <td>7. 支持內在控制感</td>
+                            <td>互動都由使用者觸發；捲動動畫跟著使用者的捲動方向前進或退回，不自動播放聲音。</td>
+                        </tr>
+                        <tr>
+                            <td>8. 減少短期記憶負擔</td>
+                            <td>選單固定在頂端並標示目前頁，內頁側欄顯示「目前位置」，色票直接附名稱與代碼。</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="foot"><a href="home.html">返回首頁</a> ｜ 柴柴們今天也很可靠，感謝你看完！</footer>
+    <button class="btn" id="topBtn" type="button" aria-label="回到頂端" hidden>▲</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

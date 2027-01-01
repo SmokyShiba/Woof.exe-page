@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>首頁 | Woof.exe 汪汪執行檔</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="title">
+    <nav class="nav" aria-label="主選單">
+        <div class="wrap">
+            <a href="home.html" class="active" aria-current="page">首頁</a>
+            <a href="team.html">柴柴小組</a>
+            <a href="sophia_new.html">優化版</a>
+            <a href="sophia_old.html">課堂練習版</a>
+            <button class="btn small" id="themeBtn" type="button">夜晚模式</button>
+        </div>
+    </nav>
+    <main class="landing">
+        <img class="pix hero" src="images/shiba-red-front.png" alt="赤柴正面像素圖">
+        <h1>Woof.exe 汪汪執行檔</h1>
+        <p>一個人，四隻柴柴的小組專頁</p>
+        <p><a class="btn big" href="team.html"><span class="blink">▶</span> PRESS START　進入柴柴小組</a></p>
+        <section class="sec">
+            <h2>組名由來</h2>
+            <p><b>Woof.exe</b> 是「汪汪執行檔」：柴犬會汪汪叫，.exe 是資工系最熟悉的執行檔。我一個人同時在跑寫程式、教學、畫畫、追劇，像多執行緒一樣，所以每個面向用一隻柴柴代表。</p>
+        </section>
+        <section class="sec">
+            <h2>組員介紹</h2>
+            <p>組員是薰柴一人，分身成四隻柴柴。</p>
+            <div class="tablewrap">
+                <table>
+                    <tr>
+                        <th>照片</th>
+                        <th>柴柴</th>
+                        <th>面向</th>
+                        <th>個性</th>
+                    </tr>
+                    <tr>
+                        <td><img class="pix mate" src="images/shiba-red-front.png" alt="赤柴"></td>
+                        <td>赤柴</td>
+                        <td>開發者 薰柴</td>
+                        <td>夜貓子，愛 debug</td>
+                    </tr>
+                    <tr>
+                        <td><img class="pix mate" src="images/shiba-black-front.png" alt="黑柴"></td>
+                        <td>黑柴</td>
+                        <td>助教 薰柴</td>
+                        <td>溫柔，愛教人</td>
+                    </tr>
+                    <tr>
+                        <td><img class="pix mate" src="images/shiba-cream-front.png" alt="白柴"></td>
+                        <td>白柴</td>
+                        <td>畫畫 薰柴</td>
+                        <td>安靜專心，一畫就忘記時間</td>
+                    </tr>
+                    <tr>
+                        <td><img class="pix mate" src="images/shiba-red-front.png" alt="豆柴"></td>
+                        <td>豆柴</td>
+                        <td>追劇 薰柴</td>
+                        <td>愛玩，愛聊劇情</td>
+                    </tr>
+                </table>
+            </div>
+            <p>組員個人頁：<a href="sophia_new.html">優化版</a>｜<a href="sophia_old.html">課堂練習版</a></p>
+        </section>
+        <div class="sec" id="design">
+            <h2>色彩規劃與設計原理</h2>
+            <h3>配色方式</h3>
+            <p>以<b>類比色</b>為主（橘、棕同屬暖色系），搭配舌頭粉作<b>強調色</b>，奶油白背景呼應柴犬毛色。深咖啡 #3E2A1B 文字配奶油白 #FFF8EC，對比高、好閱讀。</p>
+            <h3>白天模式色票</h3>
+            <div class="swatches">
+                <div class="sw" style="background:#FFF8EC;color:#3E2A1B"><b>柴柴奶油白</b>#FFF8EC<br>背景</div>
+                <div class="sw" style="background:#E8943A;color:#3E2A1B"><b>柴柴橘</b>#E8943A<br>主色（按鈕、導覽高亮）</div>
+                <div class="sw" style="background:#8B5A2B;color:#FFFFFF"><b>焦糖棕</b>#8B5A2B<br>輔色（標題、連結）</div>
+                <div class="sw" style="background:#F4A6A0;color:#3E2A1B"><b>舌頭粉</b>#F4A6A0<br>強調色（回饋、泡泡）</div>
+                <div class="sw" style="background:#3E2A1B;color:#FFF8EC"><b>深咖啡</b>#3E2A1B<br>文字、導覽列</div>
+            </div>
+            <img class="shot" src="images/adobe-color.jpeg" alt="Adobe Color 色票截圖" onerror="this.style.display='none'">
+            <h3>夜晚模式色票</h3>
+            <p>18:00 到 06:00 自動切換，也可按選單按鈕手動切換；夜晚的摸頭互動換成黑柴。沿用同一個暖色系，主要調整明暗：底色轉深可可、文字轉奶油色。</p>
+            <div class="swatches">
+                <div class="sw" style="background:#2A1D14;color:#FFF1DC"><b>夜間可可</b>#2A1D14<br>背景</div>
+                <div class="sw" style="background:#3A281B;color:#FFF1DC"><b>栗木棕</b>#3A281B<br>區塊卡片</div>
+                <div class="sw" style="background:#FFF1DC;color:#3E2A1B"><b>月光奶油</b>#FFF1DC<br>文字</div>
+                <div class="sw" style="background:#C98B4A;color:#2A1D14"><b>麥芽棕</b>#C98B4A<br>邊框</div>
+                <div class="sw" style="background:#F0B87A;color:#2A1D14"><b>淺焦糖</b>#F0B87A<br>標題、連結</div>
+                <div class="sw" style="background:#E8943A;color:#2A1D14"><b>柴柴橘</b>#E8943A<br>主色（按鈕、導覽高亮）</div>
+                <div class="sw" style="background:#F4A6A0;color:#2A1D14"><b>舌頭粉</b>#F4A6A0<br>強調色（回饋、泡泡、金句）</div>
+            </div>
+            <p>主色柴柴橘與強調色舌頭粉在兩種模式中維持相同。其他跟著切換的顏色（白天 → 夜晚）：區塊卡片 #FFFDF7 → #3A281B、背景格線 #F1E1C3 → #33241A、選單列 #2B1B10 → #0E0804、陰影 #3E2A1B → #0E0804。首頁的主視覺底色固定為深咖啡 #3E2A1B。</p>
+            <img class="shot" src="images/adobe-color-dark.jpeg" alt="夜晚模式 Adobe Color 色票截圖"
+                onerror="this.style.display='none'">
+            <h3>版面設計</h3>
+            <p>首頁由上到下為主視覺、組名、組員、設計說明；內頁採「側欄＋主內容」，手機自動改為單欄。</p>
+            <h3>介面設計八大黃金定律</h3>
+            <div class="tablewrap">
+                <table>
+                    <tr>
+                        <th>定律</th>
+                        <th>本網站的做法</th>
+                    </tr>
+                    <tr>
+                        <td>1. 為一致性努力</td>
+                        <td>所有內頁共用 style.css、選單位置、色票與像素方框風格。</td>
+                    </tr>
+                    <tr>
+                        <td>2. 滿足普遍可用性</td>
+                        <td>響應式版面、高對比文字、圖片有 alt、可用鍵盤操作柴柴卡片。</td>
+                    </tr>
+                    <tr>
+                        <td>3. 提供有用的回饋</td>
+                        <td>選單 hover 變色、目前頁高亮、點柴柴會冒出對話泡泡，好感度滿格時柴柴會轉圈跳躍。</td>
+                    </tr>
+                    <tr>
+                        <td>4. 設計結束的對話</td>
+                        <td>好感度摸滿 10 下會顯示 MAX 完成訊息，內頁頁尾有結束語。</td>
+                    </tr>
+                    <tr>
+                        <td>6. 允許簡單取消</td>
+                        <td>計數器可「重來」、收藏可再按一次收合、深淺色依時間自動切換，也能手動覆蓋。</td>
+                    </tr>
+                    <tr>
+                        <td>7. 支持內在控制感</td>
+                        <td>互動都由使用者觸發；捲動動畫跟著使用者的捲動方向前進或退回，不自動播放聲音。</td>
+                    </tr>
+                    <tr>
+                        <td>8. 減少短期記憶負擔</td>
+                        <td>選單固定在頂端並標示目前頁，內頁側欄顯示「目前位置」，色票直接附名稱與代碼。</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

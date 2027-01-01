@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>優化版 | Woof.exe 汪汪執行檔</title>
+    <link rel="icon" type="image/png" href="images/favicon-black.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="top">
+        <div class="wrap">
+            <h1>Woof.exe 汪汪執行檔</h1>
+            <p>一個人，四隻柴柴的小組專頁</p>
+        </div>
+    </div>
+    <nav class="nav" aria-label="主選單">
+        <div class="wrap">
+            <a href="home.html">首頁</a>
+            <a href="team.html">柴柴小組</a>
+            <a href="sophia_new.html" class="active" aria-current="page">優化版</a>
+            <a href="sophia_old.html">課堂練習版</a>
+            <button class="btn small" id="themeBtn" type="button">夜晚模式</button>
+        </div>
+    </nav>
+    <div class="wrap row">
+        <aside class="side">
+            <div class="box">
+                <h3>PLAYER</h3>
+                <img class="pix" src="images/shiba-red-front.png" alt="赤柴正面像素圖">
+                <p><b>薰柴</b></p>
+                <h3>目前位置</h3>
+                <p>優化版</p>
+                <h3>好感度</h3>
+                <div id="hearts" aria-hidden="true"></div>
+                <button class="btn" id="pat" type="button">摸摸頭 ▶</button>
+                <p id="patMsg">好感度 0/10</p>
+                <button class="btn small" id="patReset" type="button">重來</button>
+            </div>
+        </aside>
+        <main class="main">
+            <section class="sec">
+                <h2>薰柴 的個人介紹</h2>
+                <div class="profile">
+                    <img class="pix" src="images/shiba-red-front.png" alt="Sophia 的柴柴頭像">
+                    <div>
+                        <p class="zh">我是銘傳大學資工系的學生，我叫張尹薰，喜歡寫程式、畫畫和追劇，也喜歡把複雜的東西講到別人聽得懂。</p>
+                        <p class="en" hidden>Hi, I'm Yin-Hsun Chang, a Computer Science student at Ming Chuan University. I love coding, drawing, and binge-watching shows, and I enjoy breaking down complex ideas so anyone can easily understand them.</p>
+                        <button class="btn small" id="langBtn" type="button">Switch to English</button>
+                    </div>
+                </div>
+            </section>
+            <section class="sec">
+                <h2>我的畫畫與追劇</h2>
+                <button class="btn small" type="button" data-toggle="coll" aria-expanded="true">展開／收合</button>
+                <div id="coll">
+                    <p>我喜歡畫畫和追劇。</p>
+                    <div class="tablewrap">
+                        <table class="hobby">
+                            <tr>
+                                <th>愛好</th>
+                                <th>一</th>
+                                <th>二</th>
+                                <th>三</th>
+                            </tr>
+                            <tr>
+                                <td>畫畫</td>
+                                <td><img src="images/draw-1.jpeg" alt="畫作 1"></td>
+                                <td><img src="images/draw-2.jpeg" alt="畫作 2"></td>
+                                <td><img src="images/draw-3.jpeg" alt="畫作 3"></td>
+                            </tr>
+                            <tr>
+                                <td>追劇</td>
+                                <td><img src="images/tv-1.jpg" alt="追劇收藏 1"></td>
+                                <td><img src="images/tv-2.jpg" alt="進擊的巨人">進擊的巨人</td>
+                                <td><img src="images/tv-3.jpg" alt="追劇收藏 3"></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <div class="fx" data-fx="bow" data-text="翹屁股！進化前後對照表來了"></div>
+            <section class="sec">
+                <h2>進化前 → 進化後</h2>
+                <div class="tablewrap">
+                    <table>
+                        <tr>
+                            <th>項目</th>
+                            <th>課堂練習版</th>
+                            <th>優化版</th>
+                        </tr>
+                        <tr>
+                            <td>樣式</td>
+                            <td>沒有 CSS，瀏覽器預設外觀</td>
+                            <td>style.css：配色、像素方框、陰影</td>
+                        </tr>
+                        <tr>
+                            <td>版面</td>
+                            <td>單欄堆疊</td>
+                            <td>側欄＋主內容，手機自動變單欄</td>
+                        </tr>
+                        <tr>
+                            <td>圖片</td>
+                            <td>直接放入像素柴犬圖</td>
+                            <td>像素風不模糊、固定尺寸、深色模式描邊</td>
+                        </tr>
+                        <tr>
+                            <td>動態</td>
+                            <td>沒有</td>
+                            <td>hover transition、捲動動畫</td>
+                        </tr>
+                        <tr>
+                            <td>互動</td>
+                            <td>沒有 JavaScript</td>
+                            <td>中英切換、收藏收合、深淺色模式</td>
+                        </tr>
+                    </table>
+                </div>
+                <p>看看以前的樣子：<a href="sophia_old.html">課堂練習版</a></p>
+            </section>
+        </main>
+    </div>
+    <footer class="foot"><a href="home.html">返回首頁</a> ｜ 柴柴們今天也很可靠，感謝你看完！</footer>
+    <button class="btn" id="topBtn" type="button" aria-label="回到頂端" hidden>▲</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
